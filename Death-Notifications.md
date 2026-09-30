@@ -5,7 +5,7 @@ When an NPC or object token reaches 0 stamina, Death Tracker takes over from the
 ## What Happens on Defeat
 
 1. The defeated condition and overlay are applied.
-2. The token stays on the battlefield as an object (it is removed from the combat tracker but remains visible).
+2. The token stays on the battlefield and in the combat tracker, marked defeated. It keeps its squad and captaincy, and never gets a turn.
 3. A skull tile appears beneath the token (if the Death Marker setting is enabled).
 4. The token's Stamina bar is hidden.
 5. A chat message is posted with an **Undo** button.
@@ -20,11 +20,15 @@ Clicking **Undo** in the chat message reverses the defeat fully:
 
 - Stamina is restored.
 - The defeated condition and overlay are removed.
-- The token is re-added to the combat tracker.
+- The token is no longer marked defeated in the combat tracker, and gets back the activations it had left.
 - The Stamina bar is restored.
 - The skull tile is removed.
 
 Hovering over the Undo button highlights the token's pre-death position on the canvas as a reminder of where it was.
+
+## Hiding Defeated Tokens
+
+The **Hide Defeated Tokens** button in the token controls hides defeated tokens from the map, from the combat tracker, and from the Draw Steel Combat Tracker's dock if you use it. It only changes your own view; everyone chooses for themselves.
 
 ## Minion Deaths
 
@@ -33,6 +37,7 @@ When a minion squad takes enough damage to drop one or more minions:
 - Death Tracker calculates how many minions should die based on the squad's remaining stamina.
 - Each minion is defeated individually using the same per-token process above.
 - The squad's stamina is corrected to reflect the deaths.
+- A defeated minion takes no squad damage, so damage aimed at one can't defeat a minion that is still standing.
 
 ## Dying Escalation
 
