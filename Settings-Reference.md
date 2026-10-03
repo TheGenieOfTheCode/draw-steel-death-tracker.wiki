@@ -5,7 +5,7 @@ Every Death Tracker setting, with its default. Open them from **Settings > Modul
 | Setting | Default | What It Does |
 |---|---|---|
 | Alternative Minion Defeat UI | On | Let this module work out which minions die, instead of the system asking you. |
-| Auto-Assign Damaged Minion on Death | On | When a squad loses only part of its Stamina, the minions that were hit are the ones that die. Turn it off to decide those yourself; a whole squad going down is still handled for you. |
+| Auto-Assign Damaged Minion on Death | On | When a squad loses only part of its Stamina, the minions that were hit are the ones that die. Turn it off to choose them yourself in the death picker, which opens with the minions that were hit already chosen; a whole squad going down is still handled for you. |
 | Pick Ambiguous Deaths | On | Ask who dies when it is not clear, by picking minions on the map. Whoever dealt the damage chooses. Turn it off and the deaths are assigned for you. |
 | Dim Highlight All Candidates | On | Faintly mark every minion you could pick, so the choices are easy to see. Turn it off for a cleaner map. |
 | Director Controls All Death Picks | Off | The Director always chooses who dies, even when a player dealt the damage. |
