@@ -1,6 +1,6 @@
 # Target Damage Integration
 
-Death Tracker works alongside **Draw Steel: Target Damage**, which applies an ability's damage from a card in chat. It is recommended rather than required.
+Death Tracker works alongside **Draw Steel: Target Damage**, which applies an ability's damage from a message in chat. It is recommended rather than required.
 
 ## Death and Undo
 
@@ -8,11 +8,11 @@ When applied damage kills a target, Death Tracker processes the death as usual. 
 
 By default only the Director can undo a death this way. **Players Can Undo Deaths Their Owned Actors Caused** hands the undo button to players as well.
 
-## On the Card
+## On the Message
 
-- A target that has died drops out of the card, so the rows left are the ones still in the fight.
+- A target that has died drops out of the message, so the rows left are the ones still in the fight.
 - An undo button that would bring someone back says who, and hovering it shows where they fell.
-- The Director gets a footer on the card to settle waiting deaths now, or to release a death picker another user is holding.
+- The Director gets a footer on the message to settle waiting deaths now, or to release a death picker another user is holding.
 
 ## Related Pages
 

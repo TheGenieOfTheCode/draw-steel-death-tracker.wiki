@@ -17,7 +17,7 @@ Every Death Tracker setting, with its default. Open them from **Settings > Modul
 | Clear Defeated Tokens at Combat End | Off | Clear the fallen off the map when the encounter ends. |
 | Clear Effects on Revive | Off | A revived creature comes back free of its conditions and effects. |
 | Clean Up Orphaned Combat Tracker Entries | On | Tidy away Combat Tracker entries for creatures that are no longer there, and keep a squad’s Stamina in step as its minions die. Best left on. |
-| Players Can Undo Deaths Their Owned Actors Caused | On | Players can undo a death they caused, from the chat message that reports it. Deaths dealt from a damage card are undone on the card itself. |
+| Players Can Undo Deaths Their Owned Actors Caused | On | Players can undo a death they caused, from the chat message that reports it. Deaths dealt from a damage message are undone on that message itself. |
 
 ## Notes
 

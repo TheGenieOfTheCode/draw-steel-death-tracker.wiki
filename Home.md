@@ -25,7 +25,7 @@ Bring the fallen back with a picker, or end a fight on your terms.
 
 ## Playing Well With Others
 
-**[Draw Steel: Target Damage](Target-Damage-Integration)** is recommended: undoing damage that killed a creature brings it back, and dead targets drop out of the card.
+**[Draw Steel: Target Damage](Target-Damage-Integration)** is recommended: undoing damage that killed a creature brings it back, and dead targets drop out of the message.
 
 **Draw Steel: Combat Tools** is recommended too. With it, squad captains are handed on when they fall, and deaths caused by forced movement undo cleanly.
 
