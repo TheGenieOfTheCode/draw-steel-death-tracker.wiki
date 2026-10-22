@@ -10,7 +10,7 @@ Every Death Tracker setting, with its default. Open them from **Settings > Modul
 | Dim Highlight All Candidates | On | Faintly mark every minion you could pick, so the choices are easy to see. Turn it off for a cleaner map. |
 | Director Controls All Death Picks | Off | The Director always chooses who dies, even when a player dealt the damage. |
 | Let Director Pick Deaths | Off | Let the Director choose who dies instead of you. |
-| Death Animation Duration (ms) | 2000 | How long a creature takes to fade out as it falls. Set it to 0 to skip. |
+| Death Animation Duration (ms) | 2000 | How long a creature takes to fade out as it falls. Set it to 0 to skip. The fade is also skipped in Foundry's Low performance mode or when your system asks for reduced motion. |
 | Skip Animation on Mass Kill | On | Skip the fade when eight or more creatures fall at once, to keep things smooth. |
 | Show Death Marker | Off | Mark the spot where a creature fell. The mark follows if it is moved, and goes when it is revived. |
 | Death Marker Icon | icons/commodities/bones/skull-hollow-worn-blue.webp | The image used to mark where a creature fell. |
@@ -23,6 +23,7 @@ Every Death Tracker setting, with its default. Open them from **Settings > Modul
 
 - A few settings are per client rather than per world, meaning each player sets their own.
 - Settings that need a reload say so, and prompt you when they change.
+- With more than one Director logged in, deaths, revives and the death picker run on the **Primary Director** chosen in Draw Steel: CTLib's settings.
 
 ## Related Pages
 

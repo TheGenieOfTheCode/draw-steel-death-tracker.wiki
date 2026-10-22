@@ -30,6 +30,8 @@ Hovering over the Undo button highlights the token's pre-death position on the c
 
 The **Hide Defeated Tokens** button in the token controls hides defeated tokens from the map, from the combat tracker, and from the Draw Steel Combat Tracker's dock if you use it. It only changes your own view; everyone chooses for themselves.
 
+A defeated creature stays shown while it carries an active effect with the `draw-steel-death-tracker.keepVisible` flag, for modules whose creatures still matter after they fall. The map updates as soon as such an effect is added or removed.
+
 ## Minion Deaths
 
 When a minion squad takes enough damage to drop one or more minions:
