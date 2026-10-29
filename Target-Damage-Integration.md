@@ -8,6 +8,8 @@ When applied damage kills a target, Death Tracker processes the death as usual. 
 
 By default only the Director can undo a death this way. **Players Can Undo Deaths Their Owned Actors Caused** hands the undo button to players as well.
 
+Other modules can undo a death the same way, through the services on the [Module API](Module-API#undoing-a-death) page.
+
 ## On the Message
 
 - A target that has died drops out of the message, so the rows left are the ones still in the fight.

@@ -41,6 +41,8 @@ When a minion squad takes enough damage to drop one or more minions:
 - The squad's stamina is corrected to reflect the deaths.
 - A defeated minion takes no squad damage, so damage aimed at one can't defeat a minion that is still standing.
 
+When a minion dies outside the squad's Stamina pool, through [Power Word: Kill](Power-Word-Kill) or by deleting its token, the pool drops to what the minions still standing can hold, if it was above that. A squad of four minions with 5 Stamina each and a pool of 17 that loses one to Power Word: Kill keeps 15, what three minions can hold. This needs **Clean Up Orphaned Combat Tracker Entries**, which is on by default.
+
 ## Dying Escalation
 
 For NPCs using the Dying condition (rather than instant defeat), Death Tracker automatically escalates Dying 1 to Dying 2 to Dead per Draw Steel rules, skipping the manual steps.

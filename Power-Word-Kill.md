@@ -35,6 +35,8 @@ For minion squads, Death Tracker calculates the minimum number of minions that m
 
 Each killed token goes through the normal death process: defeated condition, skull tile, Stamina bar hidden, and a chat message. A **"Power Word: Kill"** notification appears on screen. The kill is undoable via the chat message button.
 
+When a minion is killed, its squad's Stamina pool drops to what the minions still standing can hold, if it was above that. See [Minion Deaths](Death-Notifications#minion-deaths).
+
 ## Settings
 
 There are no dedicated settings for Power Word: Kill.
