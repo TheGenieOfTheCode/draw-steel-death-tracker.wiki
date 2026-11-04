@@ -22,7 +22,7 @@
 ---
 
 **Compatibility**
-- [Target Damage Integration](Target-Damage-Integration)
+- [Target Damage on Draw Steel 1.1](Target-Damage-Integration)
 
 ---
 

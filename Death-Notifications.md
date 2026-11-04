@@ -43,6 +43,10 @@ When a minion squad takes enough damage to drop one or more minions:
 
 When a minion dies outside the squad's Stamina pool, through [Power Word: Kill](Power-Word-Kill) or by deleting its token, the pool drops to what the minions still standing can hold, if it was above that. A squad of four minions with 5 Stamina each and a pool of 17 that loses one to Power Word: Kill keeps 15, what three minions can hold. This needs **Clean Up Orphaned Combat Tracker Entries**, which is on by default.
 
+## The Death Picker
+
+While a death picker is open, the apply damage buttons are locked, so nothing lands before the deaths are settled. If the picker is still open after 15 seconds, the Director is whispered a chat message with two buttons: **Settle Deaths Now** stops waiting for the rest of the damage and settles the squad's deaths now, and **Release the Death Picker** closes any open death picker and unlocks damage for everyone.
+
 ## Dying Escalation
 
 For NPCs using the Dying condition (rather than instant defeat), Death Tracker automatically escalates Dying 1 to Dying 2 to Dead per Draw Steel rules, skipping the manual steps.

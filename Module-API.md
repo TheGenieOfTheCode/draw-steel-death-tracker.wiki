@@ -30,7 +30,7 @@ Use it after dealing damage, before acting on who is still standing.
 | Service | Description |
 |---|---|
 | `canUndoCausedDeath()` | Whether this user may undo a death caused by damage: the Primary Director always, anyone else while **Players Can Undo Deaths Their Owned Actors Caused** is on. |
-| `undoCausedDeath(tokenUuid)` | Revive a creature whose death came from damage you are undoing, along with the creatures that fell in the same death, the way Target Damage's undo does. Put the Stamina back yourself first. Returns `false` when this user may not undo it; otherwise the revival follows half a second later on the Director's client. |
+| `undoCausedDeath(tokenUuid)` | Revive a creature whose death came from damage you are undoing, along with the creatures that fell in the same death, the way an undo from Target Damage on Draw Steel 1.1, or from a target's section on Draw Steel 1.2, does. Put the Stamina back yourself first. Returns `false` when this user may not undo it; otherwise the revival follows half a second later on the Director's client. |
 | `deathGroupFor(tokenId)` | The ids of the tokens that would come back with this one, itself included. Empty when the token isn't defeated. |
 | `revivalHoverPreview(element, getTokenIds)` | While the pointer is over `element`, shows where the tokens from `getTokenIds()` fell, the same preview the Undo button in a death chat message shows. |
 

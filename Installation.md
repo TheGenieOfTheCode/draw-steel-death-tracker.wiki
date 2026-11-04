@@ -2,9 +2,11 @@
 
 ## Requirements
 
-Death Tracker requires **Draw Steel: CTLib** and **socketlib**, and Foundry offers to install both alongside it. CTLib holds the code the Combat Tools family of modules shares, and socketlib lets players' actions reach the Director's client.
+Death Tracker requires **Draw Steel: CTLib** 2.0.0 or newer, **socketlib** 1.1.3 or newer and **libWrapper** 1.12.0 or newer, and Foundry offers to install all three alongside it. CTLib holds the code the Combat Tools family of modules shares, socketlib lets players' actions reach the Director's client, and libWrapper lets Death Tracker step into squad damage and defeated tokens.
 
-**[Draw Steel: Target Damage](Target-Damage-Integration)** and **Draw Steel: Combat Tools** are recommended but not needed.
+It runs on Draw Steel 1.1 and Draw Steel 1.2.
+
+**[Draw Steel: Target Damage](Target-Damage-Integration)** is recommended on Draw Steel 1.1 only. Leave it off on Draw Steel 1.2, which has its own apply buttons for each target. **Draw Steel: Combat Tools** is recommended but not needed.
 
 ## Settings
 
