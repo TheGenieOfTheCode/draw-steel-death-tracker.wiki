@@ -73,4 +73,4 @@ The full list is in the [Settings Reference](Settings-Reference).
 ## Notes
 
 - Death Tracker only handles tokens that are part of an active combat. Tokens outside combat are handled by the system normally.
-- Retainer actors are excluded from death animations and are treated like heroes.
+- Retainers and Draw Steel 1.2 companions are excluded from death animations and are treated like heroes: at 0 Stamina they go Dying, as the system rules.

@@ -17,7 +17,7 @@ When the macro runs:
 3. Press **Enter** or double-click to confirm.
 4. Press **Escape** or right-click to cancel.
 
-Eligible targets are NPCs and minions in active combat. Heroes and retainer actors are excluded.
+Eligible targets are NPCs and minions in active combat. Heroes, retainers and companions are excluded.
 
 ## Squad Breakpoint Logic
 
